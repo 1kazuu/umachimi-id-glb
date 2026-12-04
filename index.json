@@ -164,13 +164,28 @@
       "size": 73188
     },
     {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_venus_spirittree00/tx_uTex_fl_singlemode_venus_spirittree00_0.diff.png",
+      "hash": "e368485271d2c6ade5f2f7a4d7d1be58e5df35c7b15d9fe22d9e021da4deee60",
+      "size": 39075
+    },
+    {
+      "path": "assets/atlas/championsmeeting/championsmeeting.diff.png",
+      "hash": "72fd0ee5c0125f1c65487d7a89a4e4f8e251979787b3ba11f05c9c71f2ebb055",
+      "size": 1039983
+    },
+    {
+      "path": "assets/atlas/championsmeeting/championsmeeting.json",
+      "hash": "0b55e297c129525a7590f551af88afb9f00dc2f6ede5c2355770acf11ac315fb",
+      "size": 84
+    },
+    {
       "path": "assets/atlas/common/common.diff.png",
       "hash": "9640d0a69d01a5dd6daaf80089429555c3b5952bd69492a845a55e5ef1fdb8a1",
       "size": 172090
     },
     {
       "path": "assets/atlas/common/common.json",
-      "hash": "3221e113d8f2ff4d33db5f34f7a68fb6b84050e580af040a20e07433e915318d",
+      "hash": "e6c50437e04c23c21602259f264f59fbc06a37468085917d516e482b8028e7ce",
       "size": 84
     },
     {
@@ -195,12 +210,12 @@
     },
     {
       "path": "assets/atlas/mission/mission.diff.png",
-      "hash": "e6274db44e3b7cfbc5f032da66abf20eddd2a4f732f05489c04c5b3948cc358c",
+      "hash": "1dde90af54b879bb093e685b4caa1066758d295bcc21843220ce533e989e1352",
       "size": 11159
     },
     {
       "path": "assets/atlas/mission/mission.json",
-      "hash": "8c00155a45c4717ecc62ed5794db9acdc2f4d0075b4be000cc60adae2bccb5a6",
+      "hash": "50299cdb6f19519604d23397d186eb01c7f4e2241af3e98898a67811432881d8",
       "size": 84
     },
     {
@@ -244,13 +259,23 @@
       "size": 84
     },
     {
+      "path": "assets/atlas/singlemodescenariovenus/singlemodescenariovenus.diff.png",
+      "hash": "f9a5d36a1680736cb5e5664c5cf13caa4f2fc5646feeeaa832a3f4455774557a",
+      "size": 146235
+    },
+    {
+      "path": "assets/atlas/singlemodescenariovenus/singlemodescenariovenus.json",
+      "hash": "5a55474f30179d626faf1341c62e511f2df15ff423753612cb1f21812029cf23",
+      "size": 84
+    },
+    {
       "path": "assets/atlas/singleresult/singleresult.diff.png",
       "hash": "ee698bed518d3e4cd5984a5e1b8a00ee7bf2022ef2b0ddd0524ca12665d308d3",
       "size": 128424
     },
     {
       "path": "assets/atlas/singleresult/singleresult.json",
-      "hash": "13d8a163bf64964e3c08f2345ce9b593f1aa612ca3621b57e1848621e290fc9f",
+      "hash": "c67c9e74058e5a8bc5fe4e17d86013a0f77607b5763e2503644b93b5d32b66ae",
       "size": 84
     },
     {
@@ -2704,6 +2729,36 @@
       "size": 17564
     },
     {
+      "path": "assets/textures/home/ui/texture/champions/utx_txt_home_race_round_00.png",
+      "hash": "6b6b15cec7ce80e3966043b1ba090a7499565bdec0812ea76204a2b49bf466c7",
+      "size": 21778
+    },
+    {
+      "path": "assets/textures/home/ui/texture/champions/utx_txt_home_race_round_01.png",
+      "hash": "31400b567515eee2c43a5b8fb71ba6c9af1a754b4d10b86f504cdbfe408f95e1",
+      "size": 23052
+    },
+    {
+      "path": "assets/textures/home/ui/texture/champions/utx_txt_home_race_round_02.png",
+      "hash": "fcd51da838954f70a3a659d7f0dfef6e8a5e5b84923d1112d3f2a14ec236992a",
+      "size": 28407
+    },
+    {
+      "path": "assets/textures/home/ui/texture/champions/utx_txt_home_race_round_03.png",
+      "hash": "e5eb079635e68b0171afd2fc3b6746ce3cedaf41e4e81535d5f54e64ef7d4626",
+      "size": 24127
+    },
+    {
+      "path": "assets/textures/home/ui/texture/champions/utx_txt_home_race_round_04.png",
+      "hash": "f08cfa591c0829ca6dc7bed1204461b3719088f8ccd0a0c69775c96d9ed7ff7b",
+      "size": 24453
+    },
+    {
+      "path": "assets/textures/home/ui/texture/champions/utx_txt_home_race_round_05.png",
+      "hash": "a2ebefa55ab7d4f86c99f58408964d52671e88b939473c267cb50698caae8956",
+      "size": 18305
+    },
+    {
       "path": "assets/textures/home/ui/texture/utx_btn_home_race_aggregate_01.png",
       "hash": "f5e1fee2a9340bbfbd37f32a3fd491b200c2d88404c63f1d803eb984f99b82a2",
       "size": 149278
@@ -3254,6 +3309,36 @@
       "size": 87413
     },
     {
+      "path": "assets/textures/race/champions/texture/banner/banner_champions_text_00.png",
+      "hash": "d894626c6e07a6b7cad1b6ee2b25e292a71b4fb4dd25d28ee983599b79708b0e",
+      "size": 29253
+    },
+    {
+      "path": "assets/textures/race/champions/texture/banner/banner_champions_text_01.png",
+      "hash": "fc6dc40097decc447651203ae5a9474ba3aff605a2727f35fc653fef50306f0a",
+      "size": 30366
+    },
+    {
+      "path": "assets/textures/race/champions/texture/banner/banner_champions_text_02.png",
+      "hash": "e9f968e2448eb073b452561ee691b95b499b09cb43e2854fd349417676ce15ae",
+      "size": 35537
+    },
+    {
+      "path": "assets/textures/race/champions/texture/banner/banner_champions_text_03.png",
+      "hash": "43ad2776a304166586882ec35620902c6d2021cb22086f07d43c05f8b58ee507",
+      "size": 32451
+    },
+    {
+      "path": "assets/textures/race/champions/texture/banner/banner_champions_text_04.png",
+      "hash": "da440b994241707015c8e0a8bd1ec8975039ab50ebe89b4e519b412f9c2bb6e8",
+      "size": 32541
+    },
+    {
+      "path": "assets/textures/race/champions/texture/banner/banner_champions_text_05.png",
+      "hash": "54c0e9ca161a2a20f7acd68019bad9eafb567f75f820870b53681c3c5844a452",
+      "size": 26111
+    },
+    {
       "path": "assets/textures/race/daily/tex_race_daily_00.png",
       "hash": "48d8325158ef6f2dc1c5acec56c4adb886daee138ea59e5a2c372eae255b8f68",
       "size": 320014
@@ -3647,6 +3732,11 @@
       "path": "assets/uianimation/flash/singlemode/venus/pf_fl_singlemode_venus_header_turncounter00.json",
       "hash": "b59f9b7900a199d9e832fa2eafd9fe14e05b42b38eb4e8bd0d268c02d97436dd",
       "size": 2913
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/venus/pf_fl_singlemode_venus_spirittree00.json",
+      "hash": "2eb5fd35913dec6451e02c3805b0adc1888c21b72fa3e5da7fde80fbd24c097c",
+      "size": 84
     },
     {
       "path": "character_system_text_dict.json",
