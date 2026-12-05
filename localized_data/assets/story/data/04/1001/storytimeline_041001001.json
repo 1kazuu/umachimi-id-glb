@@ -1,0 +1,258 @@
+{
+    "no_wrap": false,
+    "text_block_list": [
+        {
+            "text": "Sudah beberapa hari sejak karirku sebagai \npelatih Umamusume di Akademi Tracen dimulai."
+        },
+        {
+            "text": "Saat berjalan melewati pusat perbelanjaan terdekat \nsaat jalan-jalan, aku menemukan-"
+        },
+        {
+            "name": "Special Week",
+            "text": "Nenek! Kotak terakhir sudah kubawa masuk, ya!!"
+        },
+        {
+            "name": "Nenek Penjual Sayur",
+            "text": "Wah, cepat sekali...! Maaf ya, nak gadis, itu pasti berat, kan?"
+        },
+        {
+            "name": "Special Week",
+            "text": "Gak, kok! Dulu di kampung halamanku, Hokkaido, \naku selalu membantu Ibu bekerja di ladang!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Sekadar kotak-kotak sayuran sih bukan masalah!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Lupakan soal aku. Apa punggung Nenek masih sakit?"
+        },
+        {
+            "name": "Nenek Penjual Sayur",
+            "text": "Ah, tidak lagi, kok. Sudah jauh lebih mendingan, berkat kamu."
+        },
+        {
+            "name": "Nenek Penjual Sayur",
+            "text": "Ngomong-ngomong, bukannya kamu murid Tracen? Maaf ya nenek mengganggu \nlatihanmu. Terima kasih banyak sudah sangat peduli."
+        },
+        {
+            "name": "Special Week",
+            "text": "Gak menggangu, kok! Kalau begitu, aku kembali \nke akademi dulu ya! Jaga kesehatan punggung nenek～!"
+        },
+        {
+            "name": "Nenek Penjual Sayur",
+            "text": "Ya ampun... Dia malah lari ke arah sebaliknya... Kira-kira \ndia bisa pulang dengan selamat nggak ya..."
+        },
+        {
+            "text": "...Karena khawatir, aku menyusul gadis itu."
+        },
+        {
+            "name": "Special Week",
+            "text": "Huft! Baru kali ini aku lari sejauh ini. Bener-bener \njalan-jalan yang menyenangkan untuk penyegaran～...Tunggu!!!"
+        },
+        {
+            "name": "Special Week",
+            "text": "INI DIMANAAAA!?"
+        },
+        {
+            "name": "Special Week",
+            "text": "G-G-G-G-Gimana nih!? Bentar lagi jam malam asramaku...!",
+            "choice_data_list": [
+                "Mau pulang ke Akademi Tracen?",
+                "Mau pulang ke Akademi Tracen?"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Eh!? Uhh, Anda siapa ya...?",
+            "choice_data_list": [
+                "Aku pelatih. Sini kuantar kembali.",
+                "Aku pelatih. Sini kuantar kembali."
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Beneran!? Terima kasih banyak!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Terima kasih banyak～ ～ ～! Aku nggak bakal sampai \ntepat waktu kalau nggak ada Anda!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Ehehe, aku keasyikan latihan sendiri karena besok ada \nbalapan penting, tapi aku mungkin terlalu tenggelam di dalamnya..."
+        },
+        {
+            "name": "Special Week",
+            "text": "Lagipula, aku kan baru saja pindah dari desa, \njadi sama sekali belum terbiasa dengan jalanan \nkota metropolitan. Anda sangat membantu!"
+        },
+        {
+            "name": "Silence Suzuka",
+            "text": "Ah, Spe-chan! Itu kamu...! Aku mengkhawatirkanmu lho. \nKamu belum pulang juga padahal jam malam sudah lewat."
+        },
+        {
+            "name": "Special Week",
+            "text": "Ahh, Suzuka-san! Maafkan aku sudah membuatmu khawatir...!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Uhh, kalau begitu, Trainer-san! Terima kasih sekali lagi atas \nbantuannya! Aku pamit dulu ya."
+        },
+        {
+            "name": "Special Week",
+            "text": "Sampai jumpa ～!!"
+        },
+        {
+            "text": "Special Week mengucapkan selamat tinggal dengan senyuman, dan Silence \nSuzuka menyapaku dengan anggukan kecil, lalu keduanya kembali \nke Asrama Ritto bersama."
+        },
+        {
+            "text": "Keesokan paginya-"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Selamat pagi, Trainer-san! \"Balapan \nSeleksi\" akhirnya dimulai!"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Ketika kemampuan lari seorang Umamusume mulai berkembang, \nmereka berhak untuk berpartisipasi dalam acara tiga bulanan ini!"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Semua Umamusume yang berpartisipasi mengerahkan seluruh kemampuannya \nuntuk memamerkan kekuatan mereka, dengan harapan direkrut oleh Pelatih."
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Tidak diragukan lagi, kali ini kita akan kembali \nmenyaksikan serangkaian balapan yang sengit!",
+            "choice_data_list": [
+                "Aku tidak sabar!"
+            ]
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Ya, saya juga!!"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "-Pelatih adalah pilar bagi Umamusume. Terkadang mendukung, \nterkadang membimbing, para pelatih selalu menyemangati gadis-gadis itu \nsaat menapaki jalan panjang menuju kejayaan... Dan itulah peran Anda."
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Saya dengan tulus berharap Anda dapat bertemu dengan partner yang layak untuk dipercaya."
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Kalau begitu, semoga hari Anda menyenangkan!!"
+        },
+        {
+            "text": "Maka dimulailah Balapan Seleksi, di mana para Umamusume tangguh \nyang berpartisipasi menarik perhatian para pelatih satu per satu."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "A, ku, Nomor, Satu!! Sang Condor terbang \ntinggi, ke langit yang tak terbatas!!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Sekarang! Pelatih mana yang mau mengambil \nkehormatan untuk berpasangan denganku!?"
+        },
+        {
+            "text": "Namun, salah satu dari mereka bersinar melampaui yang lain dengan larinya yang memukau-!"
+        },
+        {
+            "name": "Komentator",
+            "text": "Memasuki lintasan lurus, kelompok pelari baru saja melewati tikungan ke-4! \nDi bawah sorotan, murid pindahan Special Week berlari di posisi ke-3, \ndan tertinggal 2 panjang kuda dari pemimpin balapan!"
+        },
+        {
+            "name": "Special Week",
+            "text": "…Sekarang!"
+        },
+        {
+            "name": "Komentator",
+            "text": "Inilah Special Week, melakukan gebrakan ganas ke arah depan, \ndan dengan cepat melesat memimpin!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Aku belum selesai!!…Haaaaaaahhh-!!"
+        },
+        {
+            "name": "Komentator",
+            "text": "Semakin menjauh dari pelari ke-2, Special \nWeek, berada di posisi pertama- melesat melewati garis finis!!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Hah, hah... Aku berhasil, juara satu...!! Dengan ini-"
+        },
+        {
+            "name": "Special Week",
+            "text": "Eh? Anda kan pelatih yang kemarin! Anda datang buat lihat aku lari!!?",
+            "choice_data_list": [
+                "Itu tadi luar biasa!",
+                "Itu tadi spektakuler!"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Ehehe! Terima kasih! Syukurlah aku bisa \nmenunjukkan kemampuanku pada Anda."
+        },
+        {
+            "name": "Special Week",
+            "text": "Mumpung aku sudah di Akademi Tracen, aku akan \nmemulai debutku, dan mewujudkan mimpiku...!",
+            "choice_data_list": [
+                "Mimpimu?",
+                "Mimpimu?"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Iya!"
+        },
+        {
+            "name": "Special Week",
+            "text": "\"Twinkle Series\", puncak dari balapan Umamusume, yang \nhanya bisa diikuti oleh mereka yang terpilih..."
+        },
+        {
+            "name": "Special Week",
+            "text": "Di atas panggung megah itu, aku ingin berlari dan memenangkan banyak balapan. \nAku ingin menjadi kuat tak tertandingi! Dan kemudian-"
+        },
+        {
+            "name": "Special Week",
+            "text": "Suatu hari nanti, aku akan jadi Umamusume No. 1 di Jepang! Dan aku \nakan membuat Ibu-ibuku menjadi saksi dari puncak kejayaanku!!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Itulah impianku!!"
+        },
+        {
+            "text": "Dengan mata yang bersungguh-sungguh,\nSpecial Week mendeklarasikan impiannya yang ambisius!"
+        },
+        {
+            "text": "Melalui matanya yang berbinar, seolah masa depan menyilaukan \nyang suatu hari akan ia capai mulai terlihat...!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Eh? U-Uhh... Haloooo? Maaf, apa aku \nbaru saja meracaukan hal yang aneh!?",
+            "choice_data_list": [
+                "Aku ingin mendukungmu menggapai impianmu!",
+                "Aku ingin mendukung impianmu!"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Eh?",
+            "choice_data_list": [
+                "Berlatihlah di bawah bimbinganku!",
+                "Berlatihlah di bawah bimbinganku!"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Y-Yang benar saja, aku benar-benar direkrut!? A-Apa boleh!?"
+        },
+        {
+            "name": "Special Week",
+            "text": "Tentu, dengan senang hati...!! Mohon bimbingannya ya, Trainer-san!!"
+        },
+        {
+            "text": "Dan begitulah, aku menjadi penanggung jawab untuk melatih Special Week!"
+        }
+    ]
+}

@@ -1,0 +1,230 @@
+{
+    "no_wrap": false,
+    "text_block_list": [
+        {
+            "text": "Beberapa hari setelah Balapan Seleksi, aku berpapasan dengan \nSpecial Week di kafetaria."
+        },
+        {
+            "name": "Special Week",
+            "text": "Terima kasih atas makanannya ! Haaah～ \nSteak hamburger wortelnya benar-benar enak!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Belum lagi tumis wortel, yakisoba wortel, dan gratin \nwortel... Ini makanan terbaik yang pernah ada～♪"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Mhm. Kamu nambah 3 piring penuh untuk setiap menu, \ndan cuma itu yang mau kamu bilang? Hebat juga ya～"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Dan di sisi lain... Heeey, El, kamu masih kuat?"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Hek... Baru dua porsi saja aku sudah hampir nggak kuat... \nSpe-chan, benar-benar gadis yang luar biasa...!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Gwaah, El-chan!? Kenapa ekspresimu kesakitan begitu!?"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Astaga, dia makin lama makin pucat lho, tapi kamu sama sekali \nnggak sadar? Seberapa polosnya sih kamu?"
+        },
+        {
+            "name": "Special Week",
+            "text": "El-chan, kamu yakin bakal baik-baik saja \npas balapan simulasi nanti...!?"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Y-Yakin desu... Perutku mungkin berat, tapi \naku ini condor yang tak bisa mati...!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "...Tunggu saja sampai aku kembali melesat \ncepat saat balapan dimulai...!"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Kamu nggak ngerencanain ini dari awal kan? Woooow, \nSpe-chan, ternyata kamu ahli strategi juga ya～"
+        },
+        {
+            "name": "Special Week",
+            "text": "Nggak kok!! Awawa, El-chan, kumohon, bertahanlah!!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Kan sudah kubilang, aku nggak apa-apa!...Hek."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Ngomong-ngomong, abaikan saja soal itu, boleh aku tanya sesuatu, \nSpe-chan? Kenapa kamu masih sekaku itu sama kami!?"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Kita kan sudah pernah bahas ini! Kita ini teman sekelas, jadi \nhilangkan saja nada formalnya, dan santai saja kalau ngobrol sama kami!"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Ah iya, aku pernah dengar itu sebelumnya. Itu salah satu momen di \nmana aku mikir, \"Ngomongnya gitu, padahal sendirinya juga lumayan kaku...\""
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Aku lebih gampang ngomong begini kok, jadi nggak masalah! \nDan jangan alihkan pembicaraannya dari Spe-chan dong!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Bena—Benar juga...!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Maaf, aku masih belum bisa ngilangin kebiasaan burukku yang \nngomong kaku biar sopan, setiap kali aku gugup."
+        },
+        {
+            "name": "Special Week",
+            "text": "Soalnya, awalnya aku khawatir apa aku benar-benar \nbisa akrab dengan kalian semua... Ehehe."
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Ini pertama kalinya kamu punya teman sebaya dan dikelilingi oleh \nsesama Umamusume... bener kan? Kamu itu anehnya sangat \nmenjaga jarak padahal gampang dideketin lho～"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Yah, santai aja dan bawa asyik～! Contoh \npaling utamanya ada di sini, lihat?"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Mau bolos kelas berikutnya dan pergi mancing nggak～?"
+        },
+        {
+            "name": "Special Week",
+            "text": "Santai level Sei-chan...!? A-Apa aku benar-benar \nbisa... mencapai levelmu...!?"
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Ah, ternyata beneran dipertimbangkan serius ya?"
+        },
+        {
+            "text": "Obrolan santai Special Week dan teman-temannya \nberlanjut sepanjang waktu makan mereka..."
+        },
+        {
+            "text": "Karena sepertinya dia menyadariku, dia menghampiri \ndan mulai mengajak ngobrol."
+        },
+        {
+            "name": "Special Week",
+            "text": "Trainer-san, semoga harimu berjalan lancar! Apa Anda sudah coba \nsteak hamburger wortel di sini? Rasanya enak baaaanget!!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Nggak pernah sekalipun terbayang di mimpiku kalau aku bisa makan semua hidangan  ini gratis... Tracen Academy memang selalu bikin aku takjub!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Aku juga nggak pernah kepikiran bakal bisa makan bareng teman-teman... \nEhehe, aku senang banget bisa ada di sini～!",
+            "choice_data_list": [
+                "Kamu kelihatannya sangat menikmati waktu di sini.",
+                "Kamu kelihatannya sangat menikmati waktu di sini."
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Iya! El-chan, Sei-chan, Grass-chan, dan juga King-chan... \nSemuanya baik banget mau temenan sama aku!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Lagipula, punya teman ngobrol, atau bahkan teman untuk \nlari bareng, dulu cuma sesuatu yang bisa \nkuimpikan waktu masih kecil."
+        },
+        {
+            "name": "Special Week",
+            "text": "Bisa ngobrol dan bersaing dengan semuanya \nkayak gini rasanya benar-benar seperti mimpi yang jadi kenyataan!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Omong-omong, aku mengirim surat buat Ibu, bareng \nfoto aku dan teman-teman sekelasku..."
+        },
+        {
+            "name": "Special Week",
+            "text": "Ibu senang banget pas lihatnya! \"Ibu lari jauh-jauh ke tetangga kita \nbuat kasih lihat fotomu!\", balas Ibu."
+        },
+        {
+            "name": "Special Week",
+            "text": "Jarak tetangga kami itu 5 kilometer, dan ngebayangin Ibu benar-benar \nlari sejauh itu... Ibuku benar-benar hiperaktif ya～!"
+        },
+        {
+            "text": "Special Week terus bercerita dengan antusias. Sepertinya tidak ada alasan untuk khawatir \nsoal kehidupan sekolahnya, karena ia dibesarkan oleh ibu yang penuh \nkasih sayang sehingga tumbuh menjadi gadis yang jujur dan baik hati."
+        },
+        {
+            "text": "-Begitulah yang kuyakini, sampai..."
+        },
+        {
+            "text": "Aku berpapasan lagi dengan Special Week pada hari \nyang sama, tapi kali ini ia dihadapkan dengan seorang \ngadis yang tampak sangat tertekan..."
+        },
+        {
+            "name": "Special Week",
+            "text": "Eh...? Maaf, bisa diulang lagi..."
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Jangan suruh aku mengulanginya lagi!! Di balapan \nsimulasi kemarin, aku sudah hampir menang..."
+        },
+        {
+            "name": "Special Week",
+            "text": "Itu karena... aku juga... ingin... menang..."
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Tapi kamu kan sudah dapat pelatih pembimbing!!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Lho...!?"
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Terus buat apa pamer kemampuan di balapan simulasi \nbiasa!!? Kamu harusnya bisa mengalah dan biarin aku yang menang...!"
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Masa depanku bakal tamat! Aku harus menaikkan peringkatku, \ndan direkrut sama pelatih... Kalau tidak... \nwaktuku tidak akan cukup...!"
+        },
+        {
+            "name": "Special Week",
+            "text": "\"Waktunya tidak cukup\"...? A-Apa maksudmu...?"
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "...Ibuku sudah lama dirawat di rumah sakit, tapi akhir-akhir ini \nkondisinya makin memburuk. Dokter bahkan memintaku untuk \nbersiap menghadapi kemungkinan terburuk."
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Dia sangat menantikan debutku... Selama ini, dia selalu \nmenyemangatiku... Kalau begini terus, waktuku tidak akan cukup...!"
+        },
+        {
+            "name": "Special Week",
+            "text": "I-Itu menyedihkan sekali..."
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Jadi kumohon, aku mohon padamu, Spe-chan...! Biarkan aku menang di \nbalapan simulasi berikutnya ya? Janji ya...?"
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "Lagi pula... Kita teman kan...?"
+        },
+        {
+            "name": "Special Week",
+            "text": "...!"
+        },
+        {
+            "name": "Teman Sekelas Spe",
+            "text": "...Ah, kita harus segera bersiap... Ayo pergi... Spe-chan."
+        },
+        {
+            "name": "Special Week",
+            "text": "...T-Tentu."
+        },
+        {
+            "text": "Pada balapan simulasi setelahnya, Special Week finis di posisi ketujuh, \ntanpa sekalipun menunjukkan kelincahan dan dobrakan gigihnya seperti biasa."
+        }
+    ]
+}

@@ -1,0 +1,251 @@
+{
+    "no_wrap": false,
+    "text_block_list": [
+        {
+            "text": "Sehari setelah balapan simulasi di mana Special Week menempati posisi ke-7, \ndia muncul lagi untuk latihan, namun-"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Hah, hah… Oke deh! Aku mulaaai!!"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Aku juga tidak akan mengalah…!"
+        },
+        {
+            "name": "Special Week",
+            "text": "Ah…!"
+        },
+        {
+            "text": "Pada saat itu-dia memberi jalan untuk El Condor Pasa \ndan Grass Wonder, yang sedang menyusul."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Wah, eh!?"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Spe-chan…?"
+        },
+        {
+            "text": "Larinya yang lesu- atau lebih tepatnya, setengah hati itu membuat bingung \nmereka berdua, yang sedang berlari di sampingnya…"
+        },
+        {
+            "name": "Special Week",
+            "text": "Hah, hah…"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Wah, wah, Spe-chan!! Ada apa denganmu!?"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Kamu biasanya selalu begitu lincah, gigih, dan \nberani!! Ke mana perginya semua itu!!?"
+        },
+        {
+            "name": "Special Week",
+            "text": "El-chan… E-Eh… M-Maaf…"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "…Hah. Aku sudah muak hari ini!! Maaf, \ntapi aku mau berhenti sampai di sini saja."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Aku tidak mau berlari dengan Spe-chan yang kondisinya menyedihkan begini!!"
+        },
+        {
+            "name": "Special Week",
+            "text": "E-El-chan…!!"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Spe-chan… Maaf, aku juga harus \npamit untuk hari ini."
+        },
+        {
+            "name": "Special Week",
+            "text": "Grass-chan… U-Um, maaf, a-aku!"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Jangan minta maaf, Spe-chan. \nKami tidak pernah ingin kamu menyalahkan dirimu sendiri."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Meski begitu… sangat berbahaya jika berlari dengan pikiran yang kacau. \nPikiran yang gelisah akan membuat larimu berantakan, yang mana \nbisa menyebabkan cedera tak terduga."
+        },
+        {
+            "name": "Special Week",
+            "text": "Grass-chan…"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Tidak perlu terburu-buru, ya, Spe-chan? Tenangkan dirimu, dan berdamailah \ndengan dirimu sendiri. Bagaimana?"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "…Lagipula, sepertinya orang yang paling ingin membantu\nmu kebetulan ada di sini.",
+            "choice_data_list": [
+                "Spe…"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Trainer-san…! Uuu, aku… aku…!"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Hehe... Kalau begitu aku permisi dulu ya～"
+        },
+        {
+            "name": "Special Week",
+            "text": "Baiklah… Terima kasih, Grass-chan."
+        },
+        {
+            "name": "Special Week",
+            "text": "…Trainer-san, aku benar-benar minta maaf.\nAku sama sekali tidak bisa berlari."
+        },
+        {
+            "name": "Special Week",
+            "text": "Kurasa perkataan Grass-chan memang benar… \nPikiranku benar-benar kacau…",
+            "choice_data_list": [
+                "Apa perkataan temanmu tadi mengganggumu?",
+                "Apa perkataan temanmu tadi mengganggumu?"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Eh…? Trainer-san, kamu tahu…?",
+            "choice_data_list": [
+                "Maaf, aku tidak sengaja mendengar percakapan kalian.",
+                "Maaf, aku tidak sengaja mendengar percakapan kalian."
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Begitu ya… Maaf, itu pasti membuatmu terkejut."
+        },
+        {
+            "name": "Special Week",
+            "text": "Aku juga… terkejut sendiri."
+        },
+        {
+            "name": "Special Week",
+            "text": "Ini pertama kalinya aku dikelilingi oleh sesama \nUmamusume dan memiliki teman sebaya… jadi ini juga \npertama kalinya aku dibentak oleh seorang teman."
+        },
+        {
+            "name": "Special Week",
+            "text": "Semuanya sangat mengejutkan. Aku tidak pernah \nmembayangkan… kalau rasanya akan sedingin ini."
+        },
+        {
+            "name": "Special Week",
+            "text": "…Aku jadi aneh sejak saat itu."
+        },
+        {
+            "name": "Special Week",
+            "text": "Tiap kali aku mencoba untuk maju dan menang, aku merasakan perasaan saat itu \nmerayap kembali… Aku merasa tubuhku kehabisan tenaga."
+        },
+        {
+            "name": "Special Week",
+            "text": "Trainer-san, apa yang harus kulakukan…? \nApa aku sudah tidak becus lagi dalam berlari?"
+        },
+        {
+            "name": "Special Week",
+            "text": "Apa aku akan menjadi… produk gagal…?"
+        },
+        {
+            "name": "Special Week",
+            "text": "Tolong, beritahu aku… apa yang harus kulakukan…!!"
+        },
+        {
+            "text": "Saat Special Week berjongkok, dia menangis tersedu-sedu."
+        },
+        {
+            "text": "Sampai dia tenang, aku tetap berada di sisinya mengawasinya…"
+        },
+        {
+            "name": "Special Week",
+            "text": "…Hah. Maafkan aku, Trainer-san… Aku sudah tenang sekarang."
+        },
+        {
+            "name": "Special Week",
+            "text": "…Sudah sore, ya. Waktu pertama kali aku tiba di sini, kupikir \nmatahari terbenam cukup lambat di sini-"
+        },
+        {
+            "name": "Silence Suzuka",
+            "text": "Spe-chan! Di situ rupanya… Oh, ah, uhh, \nmaaf, apa aku mengganggu kalian?"
+        },
+        {
+            "name": "Special Week",
+            "text": "Ah, tidak, tidak apa-apa, Suzuka-san! Ada apa…?"
+        },
+        {
+            "name": "Silence Suzuka",
+            "text": "Begini, surat dari ibumu tiba di pos hari ini, jadi aku \nberpikir untuk segera membawakannya padamu…"
+        },
+        {
+            "name": "Silence Suzuka",
+            "text": "Spe-chan, kamu selalu menantikan untuk \nmembaca surat-suratnya, kan? Karena itulah…"
+        },
+        {
+            "name": "Special Week",
+            "text": "Suzuka-san… T-Terima kasih banyak sudah menyempatkan diri \nhanya untuk mengantarkannya padaku…!"
+        },
+        {
+            "text": "Silence Suzuka menyerahkan surat itu, dan segera pergi. Apakah \nini caranya menunjukkan kepedulian pada teman sekamarnya…?"
+        },
+        {
+            "text": "-Setelah itu, Special Week perlahan membaca surat tersebut."
+        },
+        {
+            "name": "Special Week",
+            "text": "Hehe… Ibu mengatakan hal yang sama lagi.",
+            "choice_data_list": [
+                "Hal yang sama?"
+            ]
+        },
+        {
+            "name": "Special Week",
+            "text": "Ah… iya. Ibu selalu menutup surat-suratnya \nuntukku dengan pesan yang sama."
+        },
+        {
+            "name": "Special Week",
+            "text": "\"Spe, semoga kamu selalu diberkahi kebahagiaan.\" Itulah yang selalu, \ndan benar-benar selalu, dikatakan oleh para Ibuku kepadaku."
+        },
+        {
+            "name": "Special Week",
+            "text": "Baik ibu kandungku… maupun ibu angkatku."
+        },
+        {
+            "name": "Special Week",
+            "text": "…Ibu kandungku meninggal dunia sebelum aku membuka mataku untuk yang \npertama kalinya. Aku hanya pernah melihat wajahnya melalui foto."
+        },
+        {
+            "name": "Special Week",
+            "text": "Tapi ibuku yang satu lagi, yang merupakan sahabat baik ibu kandungku, \ndan yang merawatku dengan baik, selalu memberitahuku,"
+        },
+        {
+            "name": "Special Week",
+            "text": "bahwa sampai ibu kandungku menghembuskan napas terakhirnya, \nbeliau selalu berdoa untuk kebahagiaanku,"
+        },
+        {
+            "name": "Special Week",
+            "text": "…Ehehe, luar biasa, kan? Aku punya 2 ibu… Keduanya \nbenar-benar ibu yang sangat luar biasa."
+        },
+        {
+            "name": "Special Week",
+            "text": "Benar-benar… luar biasa…"
+        },
+        {
+            "name": "Special Week",
+            "text": "…tapi, apa yang sebenarnya sedang kulakukan?"
+        },
+        {
+            "name": "Special Week",
+            "text": "…Trainer-san, permisi sebentar. Aku… \nmau lari sebentar di sekitar sini."
+        },
+        {
+            "text": "…kata Special Week, sebelum dia beranjak pergi dari tempat itu."
+        }
+    ]
+}

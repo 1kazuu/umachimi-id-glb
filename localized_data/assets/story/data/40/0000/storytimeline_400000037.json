@@ -2,10 +2,10 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Ada yang tidak beres dengan <chrname>..."
+            "text": "Ada yang tidak beres dengan\n<chrname>..."
         },
         {
-            "text": "Ketika ditanya, ternyata ia belakangan ini agak sering begadang."
+            "text": "Ketika ditanya,\nternyata ia belakangan ini agak sering begadang."
         }
     ],
     "title": "Aku begadang terus..."
