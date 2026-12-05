@@ -882,7 +882,9 @@
     },
     "1075": {
         "11": "Cygames",
-        "12": "Umamusume: Pretty Derby!"
+        "12": "Umamusume: Pretty Derby!",
+        "20021": "Memaksakan diri mengejar saat sedang lelah itu pantang dilakukan.\nMangsa yang sebenarnya bisa diburu pun akan lepas.",
+        "20022": "Terlalu percaya diri akan membawa pada kehancuran.\n...Baik di alam liar, maupun di balapan."
     },
     "1076": {
         "11": "Cygames",
@@ -963,7 +965,9 @@
     },
     "1092": {
         "11": "Cygames",
-        "12": "Umamusume: Pretty Derby!"
+        "12": "Umamusume: Pretty Derby!",
+        "20021": "Aku... aku rasa masih bisa berusaha. ...Rasa sih... tapi... apa ini... memang jalan menuju bintang utama...?",
+        "20022": "Kalau bintang utama mungkin bisa melewatinya... tapi... maaf... aku... tetap saja tidak sanggup, ya..."
     },
     "1093": {
         "11": "Cygames",
@@ -1186,9 +1190,9 @@
     },
     "9001": {
         "2000": "Silakan pilih tiga Umamusume untuk diregistrasi",
-        "23001": "Terima kasih kerja samanya, Trainer！\nApa yang ingin kamu tukar hari ini?",
+        "23001": "Terima kasih kerja samanya, Trainer!\nApa yang ingin kamu tukar hari ini?",
         "23002": "Saat ini sedang ada obral loh.\nSilakan mampir dan tukarkan♪",
-        "23003": "Terima kasih kerja samanya, Trainer！\nApa yang ingin kamu tukar hari ini?",
+        "23003": "Terima kasih kerja samanya, Trainer!\nApa yang ingin kamu tukar hari ini?",
         "23004": "Terima kasih! Tolong jaga barangnya dengan baik, ya! ♪",
         "23005": "Mantap sekali Trainer-san. Itu pilihan yang sangat bagus! ♪",
         "200000": "Disini, kamu bisa baca komik\n1-panel tentang keseharian\npara Umamusume.",
@@ -1198,7 +1202,7 @@
         "200005": "Di Galeri Foto, kamu bisa melihat lagi foto yang sudah kamu ambil♪",
         "200006": "Trainer! Sudah menemukan foto yang kamu sukai?",
         "210001": "Di Daily Race, kamu bisa mendapatkan banyak item sebagai hadiah.",
-        "210002": "Tiket Daily Race akan terisi penuh setiap hari pukul 5 pagi (3:00 WIB)",
+        "210002": "Tiket Daily Race akan terisi penuh setiap hari pukul 5 pagi (03:00 WIB)",
         "210003": "Di Moonlight Shō, kamu bisa mendapatkan banyak uang.",
         "210004": "Di Jupiter Cup, kamu bisa mendapatkan berbagai macam item.",
         "220000": "Selamat datang! Silakan lihat-lihat dulu.",
@@ -1243,11 +1247,11 @@
         "20051": "Berlatihlah dengan tekun! Ayo, kita gasskeun!",
         "23014": "Ayo kita ambil!",
         "70000": "Kerja sama! Mari maju bersama!",
-        "82000": "Bersiap! Hari ini, Legend Race mana yang akan kita tantang!",
-        "82001": "Tantangan! Di Daily Legend Race, kamu bisa mendapatkan Piece!",
+        "82000": "Bersiap!\nHari ini, Legend Race mana yang akan kita tantang!",
+        "82001": "Tantangan!\nDi Daily Legend Race, kamu bisa mendapatkan Piece!",
         "95005": "Dukungan! Ayo kita berikan dukungan!",
         "95006": "Aku akan berusaha! Serahkan padaku!",
-        "141000": "Hmm, istirahat juga perlu. Jadi, bersenang-senanglah sepuasnya!",
+        "141000": "Hmm, istirahat juga perlu.\nJadi, bersenang-senanglah sepuasnya!",
         "141001": "Gacor kang! Banyak boneka Umamusume yang udah kamu dapetin!",
         "141002": "Gacor kang! Bisa dapetin banyak boneka! gacor banget asli!",
         "260009": "Selamat datang! Event Transfer『Derby Stallion Masters Edition』sedang berlangsung!",

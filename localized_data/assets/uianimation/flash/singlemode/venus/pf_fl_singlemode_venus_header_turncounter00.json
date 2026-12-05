@@ -1,6 +1,9 @@
 {
     "windows": {
-        "bundle_name": "SKALHMAOX7XQWJQXLHSIRR6P24M2T5QD"
+        "bundle_name": "6NLJRGJGYLFRXSPQFBUANBPS5GLDBGQH"
+    },
+    "android": {
+        "bundle_name": "APCLL6DUHVS4FRJG2ZWGN4OJ2QJQFN5F"
     },
     "data": {
         "motion_parameter_list": {
@@ -8,9 +11,25 @@
                 "text_param_list": {
                     "0": {
                         "position_offset": {
-                            "x": 0.02500000037252903,
+                            "x": -10,
                             "y": -3.0,
                             "z": 0.0
+                        }
+                    }
+                }
+            },
+            "5": {
+                "text_param_list": {
+                    "0": {
+                        "position_offset": {
+                            "x": -10,
+                            "y": 5,
+                            "z": 0.0
+                        },
+                        "scale": {
+                            "x": 0.85,
+                            "y": 0.85,
+                            "z": 0
                         }
                     }
                 }
@@ -18,16 +37,21 @@
             "6": {
                 "text_param_list": {
                     "0": {
-                        "text": "Left"
+                        "text": "Tersisa",
+                        "position_offset": {
+                            "x": -10.0,
+                            "y": -0.02500000037252903,
+                            "z": 0.0
+                        }
                     }
                 }
             },
             "7": {
                 "text_param_list": {
                     "0": {
-                        "text": "Turns",
+                        "text": "Putaran\ntersisa",
                         "position_offset": {
-                            "x": 3.0,
+                            "x": -17,
                             "y": 0.0,
                             "z": 0.0
                         }
@@ -37,60 +61,59 @@
             "12": {
                 "text_param_list": {
                     "0": {
-                        "text": "End"
+                        "text": "Selesai"
                     }
-                }
-            },
-            "13": {
-                "text_param_list": {
-                    "0": {
-                        "text": "SWBC race\nafter turn",
-                        "position_offset": {
-                            "x": 0.02500000037252903,
-                            "y": 1.0,
-                            "z": 0.0
-                        }
-                    },
-                    "1": {
-                        "text": "WBC race\nafter turn",
-                        "position_offset": {
-                            "x": 0.02500000037252903,
-                            "y": 1.0,
-                            "z": 0.0
-                        }
-                    },
-                    "2": {
-                        "text": "GUR race\nafter turn",
-                        "position_offset": {
-                            "x": 0.02500000037252903,
-                            "y": 1.0,
-                            "z": 0.0
-                        }
-                    }
-                }
+                }   
             },
             "14": {
                 "text_param_list": {
                     "0": {
-                        "position_offset": {
-                            "x": 8.0,
-                            "y": -0.02500000037252903,
-                            "z": 0.0
-                        }
+                        "text": "SWBC dimulai\nsetelah putaran"
+                    },
+                    "1": {
+                        "text": "WBC dimulai\nsetelah putaran"
+                    },
+                    "2": {
+                        "text": "GR dimulai\nsetelah putaran"
                     }
                 }
             },
-            "16": {
+            "15": {
                 "text_param_list": {
                     "0": {
-                        "text": "Left"
+                        "position_offset": {
+                            "x": -5,
+                            "y": -30,
+                            "z": 0.0
+                        },
+                        "scale": {
+                            "x": 0.9,
+                            "y": 0.9,
+                            "z": 0
+                        }
                     }
                 }
             },
             "17": {
                 "text_param_list": {
                     "0": {
-                        "text": "GUR Race"
+                        "text": "Tersisa",
+                        "position_offset": {
+                            "x": -15,
+                            "y": -30,
+                            "z": 0.0
+                        }
+                    }
+                }
+            },
+            "18": {
+                "text_param_list": {
+                    "0": {
+                        "position_offset": {
+                            "x": 0,
+                            "y": 37,
+                            "z": 0.0
+                        }
                     }
                 }
             }
